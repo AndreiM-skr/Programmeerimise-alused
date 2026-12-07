@@ -1,0 +1,15 @@
+package Harjutused;
+
+public  class Harjutus1 {
+
+    public static void main(String[] args) {
+
+        System.out.println("=== The Tiny Motor Show ===");
+        System.out.println("A red coupe rolls onto the show floor.");
+        System.out.println("The coupe flashes its headlights.");
+        System.out.println("A blue sedan rolls onto the show floor.");
+        System.out.println("The audience applauds!");
+        System.out.println("The next drive begins soon.");
+    }
+}
+    
